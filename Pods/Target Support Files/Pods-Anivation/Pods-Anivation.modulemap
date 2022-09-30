@@ -1,0 +1,6 @@
+framework module Pods_Anivation {
+  umbrella header "Pods-Anivation-umbrella.h"
+
+  export *
+  module * { export * }
+}
